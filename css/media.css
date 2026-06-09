@@ -66,14 +66,15 @@
     grid-template-columns: 1fr;
     grid-template-rows: 0.5fr;
     grid-template-areas:
-      "table"
-      "new-activits"
-      "Monthly-bills"
+    "new-activits"
+    "Monthly-bills"
+    "table"
       "Income-versus-expenses"
       "Payment-methods"
       "Account-summary"
       "Budget-overview";
   }
+
 }
 @media screen and (max-width: 973px) {
   .summary-cards {
@@ -84,11 +85,30 @@
   }
 }
 @media screen and (max-width: 689px) {
+header > div {
+    flex-flow: column;
+    gap: 20px;
+  }
   .summary-cards {
     grid-template-columns: 1fr;
     grid-template-areas:
       "Current-balance"
       "Income"
       "expenses-card";
+  }
+  .table {
+    overflow: scroll;
+  }
+  table {
+    width: 600px;
+    overflow: scroll;
+  }
+  .card{
+    position: relative
+;z-index: 1;
+  }
+  aside{
+position: relative
+;z-index: 100000;
   }
 }
