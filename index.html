@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>mudabbir</title>
+    <title>مدبّر | إدارة أموالك بذكاء</title>
+    <link rel="icon" href="./icons/favicon.png" />
     <link rel="stylesheet" href="./css/style.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -12,19 +13,16 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./css/all.min.css" />
-    <script
-      src="https://kit.fontawesome.com/3d4986699c.js"
-      crossorigin="anonymous"
-    ></script>
+    
   </head>
   <body>
     <aside>
       <div class="contanier">
         <div class="logo">
           <div class="right">
-            <div class="coins">
+            <div class="coins fit">
               <i
-                class="fa-solid fa-coins fa-lg"
+                class="fa-solid fa-coins fa-lg fa-xl2-lg"
                 style="color: rgb(255, 255, 255)"
               ></i>
             </div>
@@ -39,13 +37,13 @@
             <li>
               <span class="home">
                 <img src="./icons/home.png" alt="" />
-                الصفحة الرئيسية
+                <span class="no-padding"> الصفحة الرئيسية </span>
               </span>
             </li>
             <li>
               <span class="links">
                 <img src="./icons/transfer.png" alt="" />
-                المعاملات
+                <span class="no-padding"> المعاملات </span>
               </span>
             </li>
             <li>
@@ -54,19 +52,19 @@
                   class="fa-solid fa-chart-pie"
                   style="color: rgb(107, 114, 130)"
                 ></i>
-                الميزانيات
+                <span class="no-padding"> الميزانيات </span>
               </span>
             </li>
             <li>
               <span class="links">
                 <i class="fa-solid fa-piggy-bank"></i>
-                المدخرات
+                <span class="no-padding"> المدخرات </span>
               </span>
             </li>
             <li>
               <span class="links">
                 <i class="fa-solid fa-file-invoice-dollar"></i>
-                الفواتير الشهرية
+                <span class="no-padding"> الفواتير الشهرية </span>
               </span>
             </li>
           </ul>
@@ -75,25 +73,25 @@
           <h3>إجراءات سريعة</h3>
           <div>
             <button>
-              <div>
+              <div class="none-padding">
                 <img src="./icons/paper-plane.png" alt="" />
               </div>
               <span>إرسال أموال</span>
             </button>
             <button>
-              <div class="green">
+              <div class="green none-padding">
                 <img src="./icons/add.png" alt="" />
               </div>
               <span>إضافة أموال</span>
             </button>
             <button>
-              <div class="purple">
+              <div class="purple none-padding">
                 <img src="./icons/receipt-solid-full.svg" alt="" />
               </div>
               <span>دفع فاتورة</span>
             </button>
             <button>
-              <div class="red">
+              <div class="red none-padding">
                 <img src="./icons/chart-line-solid-full.svg" alt="" />
               </div>
               <span>استثمار</span>
@@ -154,7 +152,7 @@
         </div>
       </header>
       <div class="summary-cards">
-        <div>
+        <div class="Current-balance">
           <p>الرصيد الحالي</p>
           <h3>8,450 جنية</h3>
           <div>
@@ -162,7 +160,7 @@
             +2.5%
           </div>
         </div>
-        <div>
+        <div class="Income">
           <p>الدخل</p>
           <h3>15,000 جنية</h3>
           <div>
@@ -711,7 +709,8 @@
             </span>
           </div>
           <div class="total-budget">
-            <div class="top-total-budget">
+            <div class="between">
+              <div class="top-total-budget">
               <span>إجمالي الميزانية </span>
               <p>10000 جنية</p>
             </div>
@@ -719,6 +718,8 @@
               <span>المتبقي</span>
               <p>1750 جنية</p>
             </div>
+            </div>
+            
             <div class="foot-total-budget">
               <div class="t-food">
                 <p>المستخدم: 8250 جنية</p>
@@ -731,7 +732,8 @@
           </div>
           <div class="c-Budget-overview">
             <div class="orange-budget">
-              <div class="t-budget">
+              <div class="between">
+                <div class="t-budget">
                 <div class="icon-budget">
                   <i class="fa-solid fa-film"></i>
                 </div>
@@ -744,12 +746,15 @@
                 <p>750 جنية</p>
                 <span> متبقي 50% </span>
               </div>
+              </div>
+              
               <div class="b-budget">
                 <div></div>
               </div>
             </div>
             <div class="red-budget">
-              <div class="t-budget">
+              <div class="between">
+                <div class="t-budget">
                 <div class="icon-budget">
                   <i class="fa-solid fa-file-invoice-dollar"></i>
                 </div>
@@ -762,12 +767,15 @@
                 <p>2000 جنية</p>
                 <span> مستخدم 100% </span>
               </div>
+              </div>
+              
               <div class="b-budget">
                 <div></div>
               </div>
             </div>
-            <div class="bink-budget">
-              <div class="t-budget">
+            <div class="pink-budget">
+              <div class="between">
+                <div class="t-budget">
                 <div class="icon-budget">
                   <i class="fa-solid fa-heart"></i>
                 </div>
@@ -780,12 +788,15 @@
                 <p>1200 جنية</p>
                 <span> متبقي 20% </span>
               </div>
+              </div>
+              
               <div class="b-budget">
                 <div></div>
               </div>
             </div>
             <div class="green-budget">
-              <div class="t-budget">
+              <div class="between">
+                <div class="t-budget">
                 <div class="icon-budget">
                   <i class="fa-solid fa-cart-shopping"></i>
                 </div>
@@ -798,6 +809,8 @@
                 <p>4300 جنية</p>
                 <span> متبقي 14% </span>
               </div>
+              </div>
+              
               <div class="b-budget">
                 <div></div>
               </div>
@@ -808,3 +821,4 @@
     </main>
   </body>
 </html>
+پ
